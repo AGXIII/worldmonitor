@@ -72,7 +72,7 @@
     "markdownlint-cli2": "^0.20.0",
     "tsx": "^4.21.0",
     "typescript": "^5.7.2",
-    "vite": "^6.0.7",
+    "vite": "^6.4.2",
     "vite-plugin-pwa": "^1.2.0"
   },
   "dependencies": {
@@ -90,7 +90,7 @@
     "convex": "^1.32.0",
     "d3": "^7.9.0",
     "deck.gl": "^9.2.6",
-    "dompurify": "^3.1.7",
+    "dompurify": "^3.4.0",
     "fast-xml-parser": "^5.3.7",
     "globe.gl": "^2.45.0",
     "i18next": "^25.8.10",
